@@ -4,6 +4,8 @@
 >
 > **Dhinak G.** created AMFIPass. The three archived bundles identify `com.dhinakg.AMFIPass` and carry his 2022–2023 copyright notice. **Acidanthera** maintains [Lilu](https://github.com/acidanthera/Lilu). This page catalogs the builds and their versions.
 
+[![version · 1.4.1](https://img.shields.io/badge/version-1.4.1-166b72?style=flat)](https://github.com/kaoskinkae/AMFIPass/releases) [![GitHub release downloads](https://img.shields.io/github/downloads/kaoskinkae/AMFIPass/total?label=downloads&color=385878)](https://github.com/kaoskinkae/AMFIPass/releases)
+
 This repository provides a download reference for `AMFIPass-v1.4.1-RELEASE`. AMFIPass is a macOS kernel extension used in patched configurations that keep Apple Mobile File Integrity (AMFI) enabled.
 
 ## Kext history
