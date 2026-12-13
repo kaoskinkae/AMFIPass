@@ -1,7 +1,12 @@
-# AMFIPass
+# AMFIPass 1.4.1
 
-AMFIPass.kext is a kernel extension (kext) that allows macOS to boot without disabling AMFI
+This repository provides a download reference for `AMFIPass-v1.4.1-RELEASE`. AMFIPass is a macOS kernel extension used in patched configurations that keep Apple Mobile File Integrity (AMFI) enabled.
 
-Update AMFIPass to 1.4.1 and Lilu to 1.6.8 rolling
+## Version reference
 
-Repository to facilitate the download of the AMFIPass-v1.4.1-RELEASE kext
+| Component | Version recorded here |
+| --- | --- |
+| AMFIPass | 1.4.1, release build |
+| Lilu | 1.6.8, rolling build |
+
+Check the [release assets](https://github.com/kaoskinkae/AMFIPass/releases) for the exact build. These versions describe the original setup. Check your patcher's requirements before changing either extension.
