@@ -9,4 +9,4 @@ This repository provides a download reference for `AMFIPass-v1.4.1-RELEASE`. AMF
 | AMFIPass | 1.4.1, release build |
 | Lilu | 1.6.8, rolling build |
 
-Check the [release assets](https://github.com/kaoskinkae/AMFIPass/releases) for the exact build. These versions describe the original setup. Check your patcher's requirements before changing either extension.
+See [AMFIPass.kext.zip (v1.4.1)](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) for the exact build. Several releases share the same ZIP filename, so confirm the tag before downloading. These versions describe the original setup. Check your patcher's requirements before changing either extension.
