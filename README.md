@@ -26,3 +26,5 @@ Oldest to newest. The file date is the modification date of the main kext’s `I
 See [AMFIPass.kext.zip (v1.4.1)](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) for the exact build. Several releases share the same ZIP filename, so confirm the tag before downloading. These versions describe the original setup. Check your patcher's requirements before changing either extension.
 
 [Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#amfipass) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
