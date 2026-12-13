@@ -2,6 +2,16 @@
 
 This repository provides a download reference for `AMFIPass-v1.4.1-RELEASE`. AMFIPass is a macOS kernel extension used in patched configurations that keep Apple Mobile File Integrity (AMFI) enabled.
 
+## Kext history
+
+Oldest to newest. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
+
+| File date | Kext version | Release | ZIP download | Uploaded |
+| --- | --- | --- | --- | --- |
+| 2023-10-08 | 1.3.1 | [v1.3.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1) | [AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.3.1/AMFIPass.kext.zip) | 2025-05-17 |
+| 2023-10-23 | 1.4.0 | [v1.4.0](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0) | [AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.0/AMFIPass.kext.zip) | 2025-05-17 |
+| 2024-06-28 | 1.4.1 | [v1.4.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) | [AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.1/AMFIPass.kext.zip) | 2025-05-17 |
+
 ## Version reference
 
 | Component | Version recorded here |
