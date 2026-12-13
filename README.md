@@ -8,6 +8,12 @@
 
 This repository provides a download reference for `AMFIPass-v1.4.1-RELEASE`. AMFIPass is a macOS kernel extension used in patched configurations that keep Apple Mobile File Integrity (AMFI) enabled.
 
+## Upstream releases · 2026-12-13
+
+[acidanthera/Lilu 1.7.2](https://github.com/acidanthera/Lilu/releases/tag/1.7.2) is newer than the Lilu 1.6.8 rolling build in the original notes. This comparison concerns Lilu only. The archived AMFIPass version remains 1.4.1.
+
+[Verified package names, authors and checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+
 ## Kext history
 
 Oldest to newest. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
