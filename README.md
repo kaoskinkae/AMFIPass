@@ -16,13 +16,15 @@ This repository provides a download reference for `AMFIPass-v1.4.1-RELEASE`. AMF
 
 ## Kext history
 
-Oldest to newest. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
+**[Download AMFIPass-1.4.1-RELEASE.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.1/AMFIPass-1.4.1-RELEASE.zip)** · Latest in this archive · [SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#amfipass)
 
-| File date | Kext version | Release | ZIP download | Uploaded |
+| Release | Kext version | File date | Uploaded (UTC) | Download |
 | --- | --- | --- | --- | --- |
-| 2023-10-08 | 1.3.1 | [v1.3.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1) | [AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.3.1/AMFIPass.kext.zip) | 2025-05-17 |
-| 2023-10-23 | 1.4.0 | [v1.4.0](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0) | [AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.0/AMFIPass.kext.zip) | 2025-05-17 |
-| 2024-06-28 | 1.4.1 | [v1.4.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) | [AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.1/AMFIPass.kext.zip) | 2025-05-17 |
+| [v1.4.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) | 1.4.1 | 2024-06-28 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.1/AMFIPass-1.4.1-RELEASE.zip) |
+| [v1.4.0](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0) | 1.4.0 | 2023-10-23 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.4.0/AMFIPass-1.4.0-RELEASE.zip) |
+| [v1.3.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1) | 1.3.1 | 2023-10-08 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/AMFIPass/releases/download/v1.3.1/AMFIPass-1.3.1-RELEASE.zip) |
+
+<sub>File dates come from the main kext’s `Info.plist` modification time. The ZIP name follows the release tag. The version inside the kext may differ.</sub>
 
 ## Version reference
 
@@ -31,7 +33,7 @@ Oldest to newest. The file date is the modification date of the main kext’s `I
 | AMFIPass | 1.4.1, release build |
 | Lilu | 1.6.8, rolling build |
 
-See [AMFIPass.kext.zip (v1.4.1)](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) for the exact build. Several releases share the same ZIP filename, so confirm the tag before downloading. These versions describe the original setup. Check your patcher's requirements before changing either extension.
+See [AMFIPass-1.4.1-RELEASE.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) for the exact build. These versions describe the original setup. Check your patcher's requirements before changing either extension.
 
 [Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#amfipass) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
 
